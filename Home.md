@@ -111,3 +111,30 @@ Variables to use on the Template Page:
 
 - Loads the CSS files	
 = $_TEMPLATE_CSS_
+
+
+
+***
+# Sample template page
+
+    <!DOCTYPE html>
+    <html>
+	<head>
+		<title>Test</title>
+		<?php echo $_TEMPLATE_CSS_; ?>	
+		<?php echo $_TEMPLATE_JS_HEAD_; ?>	
+	</head>
+	<body>
+		<section>
+			<?php 
+				//this partial is not initialized
+				echo $_TEMPLATE_PARTIALS_('nonexistent',['name'=>'Jane Doe']);
+			?>
+		</section>
+		<div>
+			<?php echo $_TEMPLATE_CONTENT_; ?>
+			<?php echo $_TEMPLATE_PARTIALS_('spam_page',['name'=>'John Doe']); ?>
+		</div>
+		<?php echo $_TEMPLATE_JS_FOOT_; ?>
+	</body>
+</html>
