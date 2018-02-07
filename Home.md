@@ -113,6 +113,17 @@ Variables to use on the Template Page:
 = $_TEMPLATE_CSS_
 
 
+## Redirect to a Page with Flashdata
+`Template::redirect('path/to/redirect','Message to be saved','key');`
+					
+Automatically available in views data as a `string` with variable name `$_FLASHDATA_key`
+
+`Template::redirect('path/to/redirect',array('test','tost'),'keyofFlash');`
+
+Automatically available in views data as an `array` with variable name `$_FLASHDATA_keyofFlash` 
+
+
+
 
 ***
 # Sample template page
