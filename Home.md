@@ -5,17 +5,18 @@ Template.php
 dependencies 
 - anonymous functions
 - array dereferencing
+
 Uses the DIRECTORY/CONTROLLER/METHOD to group your views
 
 SAMPLE:
 
 With Directory
-URL 1: example.com/dir/class/method
-Template::load() will find the pages on views/pages/dir/class/method.php
+URL 1: `example.com/dir/class/method`
+`Template::load()` will find the pages on `views/pages/dir/class/method.php`
 
 With no directory
-URL 2: example.com/class/method
-Template::load() will find the pages on views/pages/class/method.php
+URL 2: `example.com/class/method`
+`Template::load()` will find the pages on `views/pages/class/method.php`
 
 **************************************************************************************************
 **************************************************************************************************
