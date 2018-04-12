@@ -27,12 +27,16 @@ URL 2: `example.com/class/method`
 **************************************************************************************************
 **************************************************************************************************
 load our main template
-Template::set('template','temp_main')
+
+`Template::set('template','temp_main')`
 
 //minify data upon output
+
 //removes whitespaces and tab indents
+
 //default TRUE
-Template::set('minify',true);
+
+`Template::set('minify',true);`
 
 compress data upon output
 gzip deflate
